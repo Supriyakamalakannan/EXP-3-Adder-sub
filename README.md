@@ -18,9 +18,11 @@ half_add_sub.v	Arithmetic-circuit RTL
 half_add_sub_tb.v	Stimulus and VCD generation
 
 ### Verilog Program
-```
-```
-### Testbench Program
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 132610" src="https://github.com/user-attachments/assets/c0a39458-85e5-4285-8bac-797880320177" />
+
+
+###Testbench Program
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 132640" src="https://github.com/user-attachments/assets/94ce1b30-fd42-4140-aa2d-6e0cd1eec301" />
 
 
 ### Truth Table
